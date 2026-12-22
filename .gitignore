@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.env
+.env.*
+*.jianpu.json
+*-可编辑.html
+*-input.json
+*.mp3
+*.wav
+*.zip
+/tmp/
+/output/
+/dist/

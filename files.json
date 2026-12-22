@@ -1,0 +1,16 @@
+{
+  "SKILL.md": "925e0d83a8a15782260cc42f53b2c67f5dd59436939a7e3a7c860a0095d780b6",
+  "agents/openai.yaml": "059bf0911ab3afaae0dcd8630f2d414bb8bfecc7dc31a5e9955ca221ddee789a",
+  "assets/demo.json": "86d522b4274c93fc072cabf963eed10ee66b33500848c1a66060277a4754c8bf",
+  "assets/editor.html": "631d1c7ba158d1f2900f86ec2ef76b46c2714e10179e4c1908c4cdb565516bff",
+  "references/GBT-46845-2025.pdf": "45d0bcf7d72a6bfc3e7909846e73bad330427775c1916dc31f0fe47f9f23a995",
+  "references/format.md": "c4f3a2370bc38aa277e96b316ce88c09f152580fbf6b8c0033e53a2841db9272",
+  "references/gb-checklist.md": "7b87ffbaf729d45f7bc2c271c5614ea2b85179197082a21cca64f6397173f828",
+  "references/review.md": "6ff46ab51f4ed65055764e7d78507409e072e0d11e6f6f40ca44a1404a7dd2bb",
+  "scripts/checks.py": "7225a0a6f1a382485a99556c9a467469bdcc0f825fa495c58d763d617aed58c0",
+  "scripts/engrave.py": "24ea7f42f347fa4049edf562b9f086ec7db5cff96abdc46fc0dbc10518729a0d",
+  "scripts/jianpu.py": "f72156cfc184ec925e91d4738e6e427bbbd79d9682184c3cf1139911d63a2f6c",
+  "scripts/practice.py": "92446cfc6cee825f4e81ac1cfa3ab71371efdef2949913986bda5d81965c6671",
+  "scripts/review.py": "a50f9dbcbd92d93f1b27fc4da5d23eb78096d63c35d430e943aa0ed2890b30f8",
+  "scripts/studio.py": "f2bb000f4a5fe159e87e4ac50277a2f246ad2a6e749c9a728e3f75fc14eba9ca"
+}
