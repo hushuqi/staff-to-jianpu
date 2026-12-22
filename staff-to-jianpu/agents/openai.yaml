@@ -1,0 +1,4 @@
+interface:
+  display_name: "五线谱转简谱 3.0"
+  short_description: "五线谱与简谱双向转换，支持离线编辑、曲库、排练 PDF、MusicXML、跟拍音频和六层复核"
+  default_prompt: "请用 $staff-to-jianpu 转写这份乐队分谱，保留两份独立识谱记录，按 GB/T 46845—2025 和六层流程核对，给我带原谱的离线编辑网页、单曲工程、可打印的简谱、实音跟拍音频和列明疑点的报告。"
