@@ -1,0 +1,16 @@
+{
+  "title": "晨练八小节",
+  "part": "降 B 调单簧管一",
+  "transpose": -2, "anchor": "C4", "label": "Bb", "signature": -1,
+  "meter": "4/4", "beat": "q", "bpm": 80,
+  "bars": [
+    {"id": 1, "notes": [{"p":"F4","d":"q","dyn":"mf"},"G4:q","A4:q","Bb4:q"]},
+    {"notes": [{"p":"C5","d":"q.","slur":2},"A4:e","G4:q","F4:q"]},
+    {"notes": "Bb4:q B4:q C5:q D5:q"},
+    {"notes": "C5:h R:h"},
+    {"break_before":true, "signature":1, "notes": [{"p":"G4","d":"q","dyn":"f"},"A4:q","B4:q","C5:q"]},
+    {"notes":"D5:h E5:q F#5:q"},
+    {"meter":"2/4","notes":["G5:e","R:e",{"p":"D5","d":"q","tie":true}]},
+    {"meter":"4/4","notes":"D5:q B4:q G4:h"}
+  ]
+}
